@@ -9,6 +9,14 @@ async function sendToQueue() {
     const queue = 'message';
     await channel.assertQueue(queue, { durable: false }); // Ensure the queue exists
 
+
+    //multiple queue sample
+    const queue2 = 'logs';
+    const queue3 = 'fanout';
+//    await channel.assertQueue(queue2, queue3, { durable: false }); // Ensure the queue exists
+//    await channel.bindQueue(queue, queue, ''); // Ensure the queue exists
+//    channel.publish(queue2, '' , Buffer.from('hello consumer'))
+
     const message = 'hello consumer';
     channel.sendToQueue(queue, Buffer.from(message));     // Send message to queue
 

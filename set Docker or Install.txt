@@ -7,3 +7,6 @@ docker run -it --rm --name rabbitmq -p 5672:5672 -p 15672:15672 rabbitmq:3.12-ma
 or 
 https://www.erlang.org/patches/otp-25.3.2
 https://www.rabbitmq.com/install-windows.html
+
+
+npm install amqplib

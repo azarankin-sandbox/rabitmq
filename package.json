@@ -1,0 +1,25 @@
+{
+  "name": "rabitmq",
+  "version": "1.0.0",
+  "description": "",
+  "main": "send.js",
+  "scripts": {
+    "start": "npm .",
+    "send": "node send.js",
+    "receive": "node receive.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/w3arthur/rabitmq.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/w3arthur/rabitmq/issues"
+  },
+  "homepage": "https://github.com/w3arthur/rabitmq#readme",
+  "dependencies": {
+    "amqplib": "^0.10.3"
+  }
+}
